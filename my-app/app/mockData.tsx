@@ -42,3 +42,46 @@ export const sampleQuestions: string[] = [
   "What should I do if I forget a pillar of the prayer?",
   "How should Eid prayer be performed?"
 ];
+
+export const fatwas: FatwaSummarised[] = [
+  {
+    id: 1,
+    question: "Does touching a dog invalidate wudu?",
+    answer:
+      "Touching a dog does not invalidate wudu. However, if its saliva comes into contact with one's body or clothing, it should be washed.",
+    createdDate: "2026-12-20T10:30:00Z",
+    answeredBy: "Ustadh Abu Fajr",
+  },
+  {
+    id: 2,
+    question: "Can I pray voluntary prayers after Asr?",
+    answer:
+      "Voluntary prayers should generally not be performed after Asr until sunset, except for prayers that have a specific reason.",
+    createdDate: "2026-12-21T14:15:00Z",
+    answeredBy: "Ustadh Abu Sulayman",
+  },
+  {
+    id: 3,
+    question: "What should a person do if they forget a rak'ah in prayer?",
+    answer:
+      "If a person forgets a rak'ah, they should complete their prayer according to the relevant rulings and perform sujud as-sahw where required.",
+    createdDate: "2026-12-22T09:45:00Z",
+    answeredBy: "Ustadh Abu Fajr",
+  },
+  {
+    id: 4,
+    question: "Is it permissible to delay Zakah?",
+    answer:
+      "Zakah becomes obligatory when its conditions are met. It should be paid promptly, and delaying it without a valid reason is not permissible.",
+    createdDate: "2026-12-23T11:20:00Z",
+    answeredBy: "Ustadh Abu Sulayman",
+  },
+  {
+    id: 5,
+    question: "Can a person make du'a in their own language during sujud?",
+    answer:
+      "There are differing scholarly discussions regarding making du'a in languages other than Arabic during prayer. A person should follow the guidance of the scholars they trust.",
+    createdDate: "2026-12-24T16:00:00Z",
+    answeredBy: "Ustadh Abu Fajr",
+  },
+];

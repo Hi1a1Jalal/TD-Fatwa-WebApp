@@ -1,24 +1,14 @@
-import "@testing-library/jest-dom";
 import { render, screen } from "@testing-library/react";
 import Page from "../app/page";
+import { describe, expect, it, vi } from "vitest";
 
-const mockUseQuery = jest.fn();
+const mockUseQuery = vi.fn();
 
-jest.mock("@tanstack/react-query", () => ({
-  ...jest.requireActual("@tanstack/react-query"),
+vi.mock("@tanstack/react-query", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("@tanstack/react-query")>()),
   useQuery: () => mockUseQuery(),
 }));
 
-jest.mock("next/navigation", () => ({
-  useRouter() {
-    return {
-      prefetch: () => null,
-      push: jest.fn(),
-      replace: jest.fn(),
-      back: jest.fn(),
-    };
-  },
-}));
 mockUseQuery.mockReturnValue({
   data: [],
   isLoading: false,
@@ -26,11 +16,11 @@ mockUseQuery.mockReturnValue({
   error: null,
   isSuccess: true,
 });
-global.fetch = jest.fn(() =>
+global.fetch = vi.fn(() =>
   Promise.resolve({
     json: () => Promise.resolve(),
   }),
-) as jest.Mock;
+) as unknown as typeof fetch;
 
 describe("render Home Page", () => {
   it("render the static texts", async () => {
