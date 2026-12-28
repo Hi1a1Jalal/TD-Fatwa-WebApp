@@ -10,7 +10,7 @@ interface FatwaCardDetailedProps {
 export default function FatwaCardDetailed({ fatwa }: FatwaCardDetailedProps) {
   const router = useRouter();
   return (
-    <div className="bg-sky-900 rounded-4xl w-full max-w-11/12 ">
+    <div className="bg-sky-900 rounded-4xl w-full max-w-11/12 my-6">
       <div className="p-8">
         {/* Question */}
         <h1 className="font-semibold">Question</h1>
