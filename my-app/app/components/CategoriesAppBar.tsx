@@ -71,7 +71,7 @@ export default function CategoriesAppBar({
                 open={open}
                 onClose={handleCategoryClick}
               >
-                <Link href={`/subcategories/${selectedCategory?.id}`}>
+                <Link href={`/basecategories/${selectedCategory?.id}`}>
                   <MenuItem
                     key={selectedCategory?.id}
                     onClick={handleCategoryClick}
