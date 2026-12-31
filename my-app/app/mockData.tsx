@@ -18,6 +18,7 @@ export interface FatwaSummarised {
   answer: string;
   createdDate: string;
   dateAnswered: string;
+  answeredBy: string;
 }
 
 
@@ -51,7 +52,9 @@ export const fatwas: FatwaSummarised[] = [
     answer:
       "Touching a dog does not invalidate wudu. However, if its saliva comes into contact with one's body or clothing, it should be washed.",
     createdDate: "2026-12-20T10:30:00Z",
-    dateAnswered: "Ustadh Abu Fajr",
+    answeredBy: "Ustadh Abu Fajr",
+    dateAnswered: "2020-01-01"
+
   },
   {
     id: 2,
@@ -59,7 +62,8 @@ export const fatwas: FatwaSummarised[] = [
     answer:
       "Voluntary prayers should generally not be performed after Asr until sunset, except for prayers that have a specific reason.",
     createdDate: "2026-12-21T14:15:00Z",
-    dateAnswered: "Ustadh Abu Sulayman",
+    answeredBy: "Ustadh Abu Sulayman",
+    dateAnswered: "2020-01-01"
   },
   {
     id: 3,
@@ -67,7 +71,8 @@ export const fatwas: FatwaSummarised[] = [
     answer:
       "If a person forgets a rak'ah, they should complete their prayer according to the relevant rulings and perform sujud as-sahw where required.",
     createdDate: "2026-12-22T09:45:00Z",
-    dateAnswered: "Ustadh Abu Fajr",
+    answeredBy: "Ustadh Abu Fajr",
+    dateAnswered: "2020-01-01"
   },
   {
     id: 4,
@@ -75,7 +80,8 @@ export const fatwas: FatwaSummarised[] = [
     answer:
       "Zakah becomes obligatory when its conditions are met. It should be paid promptly, and delaying it without a valid reason is not permissible.",
     createdDate: "2026-12-23T11:20:00Z",
-    dateAnswered: "Ustadh Abu Sulayman",
+    answeredBy: "Ustadh Abu Sulayman",
+    dateAnswered: "2020-01-01"
   },
   {
     id: 5,
@@ -83,6 +89,7 @@ export const fatwas: FatwaSummarised[] = [
     answer:
       "There are differing scholarly discussions regarding making du'a in languages other than Arabic during prayer. A person should follow the guidance of the scholars they trust.",
     createdDate: "2026-12-24T16:00:00Z",
-    dateAnswered: "Ustadh Abu Fajr",
+    answeredBy: "Ustadh Abu Fajr",
+    dateAnswered: "2020-01-01"
   },
 ];
