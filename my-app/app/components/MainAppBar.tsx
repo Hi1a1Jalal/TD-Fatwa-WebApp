@@ -76,6 +76,17 @@ export default function MainAppBar({
               unmountOnExit
             >
               <List component="div" disablePadding>
+
+                <Link
+                  href={`/basecategories/${category?.id}`}
+                  onClick={toggleDrawer(false)}
+                >
+                  <ListItemButton key={category.id} sx={{ pl: 4 }}>
+                    <ListItemText primary={category.baseCategory} />
+                  </ListItemButton>
+                </Link>
+                <Divider sx={{ my: 0.5 }} />
+
                 {category.subCategories.map((subCategory) => (
                   <Link
                     href={`/subcategories/${subCategory.id}`}
