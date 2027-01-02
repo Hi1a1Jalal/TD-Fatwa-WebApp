@@ -4,6 +4,7 @@ import {
   Box,
   Button,
   Collapse,
+  Divider,
   Drawer,
   IconButton,
   List,
@@ -42,7 +43,7 @@ export default function CategoriesAppBar({
     setSelectedCategory(category);
   };
 
-  const handleSubCategoryClick = () => {
+  const handleCategoryClick = () => {
     setAnchorEl(null);
     setSelectedCategory(null);
   };
@@ -50,17 +51,13 @@ export default function CategoriesAppBar({
   const open = Boolean(anchorEl);
 
   if (breakpoint === "mobile" || breakpoint === "tablet") {
-    return (
-      <></>
-    )
+    return <></>;
   } else {
     return (
-      <Box >
-        <AppBar
-          position="static"
-        >
+      <Box>
+        <AppBar position="static">
           <Toolbar>
-            <Tabs textColor="inherit" scrollButtons variant="scrollable" >
+            <Tabs textColor="inherit" scrollButtons variant="scrollable">
               {categories?.map((category) => (
                 <Tab
                   key={category.baseCategory}
@@ -72,13 +69,23 @@ export default function CategoriesAppBar({
               <Menu
                 anchorEl={anchorEl}
                 open={open}
-                onClose={handleSubCategoryClick}
+                onClose={handleCategoryClick}
               >
+                <Link href={`/basecategories/${selectedCategory?.id}`}>
+                  <MenuItem
+                    key={selectedCategory?.id}
+                    onClick={handleCategoryClick}
+                  >
+                    {selectedCategory?.baseCategory}
+                  </MenuItem>
+                </Link>
+                <Divider sx={{ my: 0.5 }} />
+
                 {selectedCategory?.subCategories.map((subCategory) => (
                   <Link href={`/subcategories/${subCategory.id}`}>
                     <MenuItem
                       key={subCategory.id}
-                      onClick={handleSubCategoryClick}
+                      onClick={handleCategoryClick}
                     >
                       {subCategory.subCategory}
                     </MenuItem>

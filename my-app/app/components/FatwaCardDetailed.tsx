@@ -38,6 +38,10 @@ export default function FatwaCardDetailed({ fatwa }: FatwaCardDetailedProps) {
             <span className="font-semibold">Subcategory:</span>{" "}
             {fatwa.subCategory}
           </h2>
+          <h2>
+            <span className="font-semibold">Date Answered:</span>{" "}
+            {new Date(fatwa.dateAnswered).toLocaleDateString()}
+          </h2>
         </div>
 
         {/* Answer */}

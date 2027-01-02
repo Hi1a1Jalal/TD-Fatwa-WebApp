@@ -5,6 +5,7 @@ const SubCategoryWithId = z.object({
     subCategory: z.string()
 })
 const Categories = z.object({
+  id: z.string(),
   baseCategory: z.string(),
   subCategories: SubCategoryWithId.array(),
 });
